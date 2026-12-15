@@ -1,0 +1,25 @@
+{
+  "name": "이청(以聽) 새출발",
+  "short_name": "이청 새출발",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ko",
+  "theme_color": "#173b57",
+  "background_color": "#f2f5f8",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
